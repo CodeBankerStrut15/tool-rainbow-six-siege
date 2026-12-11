@@ -1,0 +1,7 @@
+[package]
+name = "tool_rainbow_six_siege"
+version = "0.4.15"
+edition = "2021"
+
+[dependencies]
+# z9ak-b61f
