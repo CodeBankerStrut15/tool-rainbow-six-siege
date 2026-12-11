@@ -1,0 +1,4 @@
+# runtime pins for tool-rainbow-six-siege (7mrw-c6135d)
+click>=8,<9
+rich
+# wwv7-a3ca
