@@ -1,0 +1,8 @@
+# 7mrw-c6135d
+*.lock.bak
+*.out
+target/
+*.egg-info/
+tmp/
+__pycache__/
+# 8bhb-c286
