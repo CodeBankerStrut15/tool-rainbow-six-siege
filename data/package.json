@@ -1,0 +1,15 @@
+{
+  "build": "7mrw-c6135d",
+  "stack": [
+    "python",
+    "bash",
+    "rust"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 980,
+  "rev": "h3py-c4bf"
+}
